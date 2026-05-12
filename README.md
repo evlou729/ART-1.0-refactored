@@ -1,4 +1,4 @@
-# IVSonance — Python port of the ART zebrafish reconstruction pipeline
+# ART-1.0 refactored — Python port of the ART zebrafish reconstruction pipeline
 
 A Python reimplementation of the **Acoustofluidic Rotational Tweezing (ART)**
 3D reconstruction code from:
